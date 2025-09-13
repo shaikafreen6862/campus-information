@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelligent Campus Information System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Intelligent Campus Information System</h1>
+        <p>Your AI-powered assistant for all campus-related queries</p>
+    </header>
+
+    <nav>
+        <button class="nav-btn" onclick="showModule('academic')">Academic Schedules</button>
+        <button class="nav-btn" onclick="showModule('facilities')">Facility Timings</button>
+        <button class="nav-btn" onclick="showModule('events')">Campus Events</button>
+        <button class="nav-btn" onclick="showModule('dining')">Dining Services</button>
+        <button class="nav-btn" onclick="showModule('library')">Library Resources</button>
+        <button class="nav-btn" onclick="showModule('admin')">Administrative Procedures</button>
+    </nav>
+
+    <main>
+        <section id="info-display">
+            <h2>Welcome to the Campus Info System</h2>
+            <p>Select a module above or ask the chatbot for information.</p>
+        </section>
+
+        <section id="chatbot">
+            <h2>Campus Chatbot</h2>
+            <div id="chat-messages"></div>
+            <div id="chat-input-area">
+                <input type="text" id="user-input" placeholder="Ask me anything about campus...">
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
